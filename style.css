@@ -14,7 +14,6 @@
   --cor-branca: #ffffff;
   --sombra: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.02);
   --borda-arredondada: 16px;
-  --transicao: all 0.25s ease;
 }
 
 body {
@@ -89,7 +88,6 @@ header {
   text-decoration: none;
   color: var(--cor-texto);
   font-weight: 500;
-  transition: var(--transicao);
   font-size: 1rem;
 }
 
@@ -156,7 +154,6 @@ header {
   border-radius: 40px;
   text-decoration: none;
   font-weight: 600;
-  transition: var(--transicao);
   border: 2px solid var(--cor-primaria);
   box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.2);
 }
@@ -239,7 +236,6 @@ header {
   border-radius: var(--borda-arredondada);
   overflow: hidden;
   box-shadow: var(--sombra);
-  transition: var(--transicao);
 }
 
 .projeto-card:hover {
