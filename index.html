@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Vida | João Miguel Lopes Pereira</title>
+
+    <!-- Font Awesome para ícones (versão gratuita) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <!-- Google Fonts: Fonte moderna e limpa -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS Externo (salve o CSS abaixo em um arquivo style.css) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO E NAVEGAÇÃO -->
+    <header>
+        <div class="container navbar">
+            <a hrec="#" class="logo">Sobre Mim</a>
+            <!-- Menu hamburger para mobile -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#projetos">História</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- SEÇÃO HERO (INÍCIO) -->
+        <section id="inicio" class="hero">
+            <div class="container">
+                <div class="hero-conteudo">
+                    <p class="hero-saudacao">👋 Olá, eu sou</p>
+                    <h1 class="hero-nome">João Miguel<br><span class="hero-destaque">Lopes Pereira</span></h1>
+                    <p class="hero-descricao">
+                       Eu sou nascido e criado em Umuarama-PR. Aluno do Colégio Sesi de Umuarama.
+                       Busco me formar em Engenharia de Software e me tornar um desenvolvedor de Back-End.
+                    </p>
+                    <div>
+                        <a href="#projetos" class="btn">Ver Minha História<i class="fas fa-arrow-right"
+                                style="margin-left: 8px;"></i></a>
+                    </div>
+                </div>
+                <div class="hero-imagem">
+                    <!-- Substitua 'caminho/para/sua-foto.jpg' pela sua imagem -->
+                    <img src="img/e1f8fd0f-6db0-45e6-9e2a-3f8fc1d15ddd.jpg" alt="" class="avatar-imagem">
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO SOBRE -->
+        <section id="sobre">
+            <div class="container">
+                <h2 class="section-titulo">Sobre Mim</h2>
+                <div class="sobre-grid">
+                    <div class="sobre-texto">
+                        <p>
+                            Sou um estudante de Desenvolvimento de Sistemas apaixonado por tecnologia e design
+                            gosto muito de computadores e jogos em geral.
+                             Também gosto de Futebol e Tênis de Mesa. VAI FLAMENGO
+                        </p>
+                        <p>
+                            Meu sonho é cursar Engenharia de Software e me tornar programador na área de Back-End.
+                            Após isso pretendo me mudar de país, possívelmente para algum lugar da Europa.
+                        </p>
+                        <div class="habilidades-lista">
+                            <span class="skill-tag">Bloons TD6</span>
+                            <span class="skill-tag">Roblox</span>
+                            <span class="skill-tag">Euro Truck Simulator</span>
+                            <span class="skill-tag">CupHead</span>
+                            <span class="skill-tag">Fifa</span>
+                            <span class="skill-tag">Pro Evolution Soccer</span>
+                        </div>
+                    </div>
+                    <div style="text-align: center;">
+                        <!-- Você pode substituir por uma imagem real -->
+                        <div>
+                           <img src="img/30ad11cd-f27a-477a-89f4-6410e2fa90d1.jpg" alt="" class="imagem">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO PROJETOS -->
+        <section id="projetos">
+            <div class="container">
+                <h2 class="section-titulo">Momentos Importantes</h2>
+                <div class="projetos-grid">
+
+                    <!-- Projeto 1 -->
+                    <div class="projeto-card">
+                        <div class="projeto-img">
+                            <img src="img/261dd859-35d9-4e83-9ca3-e26680c5a0b7.jpg" alt="" class="fotoescola">
+                        </div>
+                        <div class="projeto-info">
+                            <h3 class="projeto-titulo">Primeiro Dia de Aula</h3>
+                            <p class="projeto-desc">Essa é uma foto do meu primeiro dia de aula de todos.
+                                 Lembro que chorei muito indo para lá.</p>
+                            <a href="#" class="projeto-link">Ver detalhes <i class="fas fa-arrow-right"></i></a>
+
+                        </div>
+                    </div> 
+
+                    <!-- Projeto 2 -->
+                    <div class="projeto-card">
+                        <div class="projeto-img">
+                            <img src="img/55e9e6c2-d6ff-4767-8e1d-5d4f3e261ed3.jpg" alt="" class="fotoescola1">
+                        </div>
+                        <div class="projeto-info">
+                            <h3 class="projeto-titulo">Minha Primeira Bicicleta</h3>
+                            <p class="projeto-desc">No meu aniversário de 6 anos,
+                                 e meu tio que morava em outra cidade apareceu com essa bicicleta em casa.</p>
+                            <a href="#" class="projeto-link">Ver detalhes <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Projeto 3 -->
+                    <div class="projeto-card">
+                        <div class="projeto-img">
+                         <img src="img/dd931b4d-e8c1-4a42-b42b-a0e69cf0160e.jpg" alt="" class="fotoescola2">
+                        </div>
+                        <div class="projeto-info">
+                            <h3 class="projeto-titulo">Primeiro Computador</h3>
+                            <p class="projeto-desc">Uma foto minha tocando violãozinho no meu primeiro computador.</p>
+                            <a href="#" class="projeto-link">Ver detalhes <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="banner">
+                <img src="img/Design sem nome.jpg" alt="">
+            </div>
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 João Miguel.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
